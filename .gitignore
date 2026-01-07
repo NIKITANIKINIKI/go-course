@@ -1,0 +1,17 @@
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+go.sum
+
+*.tmp
+*.log
+
+.vscode/
+.idea/
+*.swp
+*.DS_Store
+
+.env
